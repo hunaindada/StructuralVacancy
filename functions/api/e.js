@@ -1,4 +1,4 @@
-// POST /api/e  records a game event or an email signup.  GET /api/e  reports whether storage is connected.
+// POST /api/e  records a game event, a page visit or an email signup.  GET /api/e  reports whether storage is connected.
 import { json, init } from "./_db.js";
 
 const EVENTS = new Set([
@@ -40,6 +40,14 @@ export async function onRequestPost({ request, env }) {
       const email = String(b.email || "").trim().toLowerCase();
       if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return json({ ok: false, error: "email" }, 400);
       await env.DB.prepare("INSERT OR IGNORE INTO emails (email, ts, vid) VALUES (?, ?, ?)").bind(email, now, vid).run();
+      return json({ ok: true });
+    }
+    if (b.t === "view") {
+      const path = String(b.path || "/").toLowerCase().replace(/\.html$/, "").replace(/\/+$/, "") || "/";
+      if (path.length > 80 || !/^\/[a-z0-9_\-\/.]*$/.test(path)) return json({ ok: false }, 400);
+      let ref = String(b.ref || "").toLowerCase();
+      if (ref.length > 80 || !/^[a-z0-9.\-]+$/.test(ref)) ref = null;
+      await env.DB.prepare("INSERT INTO views (ts, path, ref, vid) VALUES (?, ?, ?, ?)").bind(now, path, ref, vid).run();
       return json({ ok: true });
     }
     if (b.t === "event" && EVENTS.has(b.name)) {

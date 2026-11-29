@@ -1,4 +1,4 @@
-// Shared helpers for the Price the Deal backend. Storage is a D1 database bound as DB.
+// Shared helpers for the site backend (Price the Deal events, email signups, page visits). Storage is a D1 database bound as DB.
 export const json = (o, s = 200) =>
   new Response(JSON.stringify(o), {
     status: s,
@@ -12,5 +12,7 @@ export async function init(db) {
     ),
     db.prepare("CREATE INDEX IF NOT EXISTS events_name_day ON events (name, day)"),
     db.prepare("CREATE TABLE IF NOT EXISTS emails (email TEXT PRIMARY KEY, ts INTEGER NOT NULL, vid TEXT)"),
+    db.prepare("CREATE TABLE IF NOT EXISTS views (ts INTEGER NOT NULL, path TEXT NOT NULL, ref TEXT, vid TEXT)"),
+    db.prepare("CREATE INDEX IF NOT EXISTS views_ts ON views (ts)"),
   ]);
 }

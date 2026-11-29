@@ -1,0 +1,61 @@
+# StructuralVac — Working Context
+
+Shared brief for any AI tool (Claude, Duet, Grok) working on @StructuralVac or structuralvacancy.com.
+Lives at CONTEXT.md in the site repo. The live site doesn't serve it, but the repo is public on GitHub, so keep secrets and anything private out of it. Read this first. Update the Changelog and Open Items at the end of every work session.
+
+Last updated: 2026-11-29
+
+## What it is
+- **@StructuralVac** on X: CRE "water cooler" desk account on U.S. industrial real estate, especially small-bay and shallow-bay.
+- **structuralvacancy.com**: companion site with short desk notes and the Price the Deal game.
+- **Goal:** more real followers and engagement while keeping the brand authentic.
+
+## Hard rules
+- **Identity:** the owner doesn't mind people linking the account to him (Nov 2026). There's no need to hide it, but don't advertise it on the site either.
+- **Composite deals only.** No real or traceable deals, tenants or comps, and never use his firm's data.
+- **No investment advice.** No stock calls and no REIT buy/sell opinions.
+- **Nothing goes live without approval.** Every site push and X post needs an explicit go-ahead.
+- **Never post, like, reply or sign in on X** unless the owner explicitly approves that specific action.
+
+## Voice
+- Operator's seat, dry and data-first. Short desk notes, not "thought leadership."
+- No hype, no emoji, no hashtag spam. "Insights" and "thought leader" are banned words.
+- Drafts are a starting point. The owner rewrites them in his own voice before posting.
+
+## Content
+- **Cadence:** 2 posts a day and at least 5 replies a day.
+- **Mix:** Texas plus national, not Texas only.
+- **Fintwit:** treat it as an audience to reach. Use industrial-to-economy "bridge" posts (tenant behavior as a Main Street signal, rates, tariffs and reshoring tested against deal data). It is not a second topic.
+- **AI:** AI posts are fair game where AI meets knowledge work and real estate.
+- **Posting:** standalone posts beat replies and retweets for reach. Links don't hurt reach. Replies and shares are the strongest signals. The first 2 hours matter most.
+
+## Site
+- **Hosting:** Cloudflare Pages project `structuralvacancy`. It deploys from GitHub `hunaindada/structuralvacancy` branch `main` with no build step; every file in the repo is served as is. A redeploy takes about 75 seconds after a push.
+- **Pages:** `index.html` (homepage; keep Notes to one row), `notes.html`, one HTML file per note, `play.html` (/play), `sitemap.xml`, `robots.txt`, `og.jpg`. Most pages are bundled files; `play.html` is plain HTML.
+- **Backend:** Cloudflare Pages Functions in `functions/api/` (`e.js` game events, page visits and email signups, `crowd.js` bid sheet, `stats.js` private stats). D1 database `price-the-deal` bound as `DB`, with tables `events`, `emails` and `views`.
+- **Visit tracking:** every page loads `/v.js` in its `<head>`, which logs one row per page view to `views` (path, referring site, anonymous browser ID). Any new page needs the same `<script src="/v.js"></script>` line. Counting began 2026-11-29. Opening any page once with `?me=1` stops counting that browser.
+- **Analytics:** Cloudflare Web Analytics is also on for the whole site, but it can only be read in the Cloudflare dashboard.
+- **Reading the numbers:** Claude reads the D1 database directly through the Cloudflare connector, from any device. `/api/stats?key=...` shows the same numbers as a page once the `STATS_KEY` secret is set.
+- **CONTEXT.md:** `_redirects` sends requests for it to the homepage, so it never shows up on the live site.
+- **Commits:** end with a `Co-Authored-By:` line for the AI that made the change.
+
+## Price the Deal (/play)
+- One composite industrial deal a day, with 30 deals across 27 markets. Players read the tear sheet and the generated site sketch, then bid the price per SF (within 3% wins).
+- **Features:** regional color accents, Challenge a friend, real public comps shown after the award, a market picker, an email gate after 3 free plays, event tracking, and a bid sheet that stays hidden until 5 or more players finish a deal.
+- **Known issue:** five bids is too easy. Through 2026-11-29 nobody had lost a daily deal. A single-bid version is the planned fix.
+- **Where it stands (2026-11-29):** nearly all players came on launch day and few returned. The email box converts well but few people reach it. Reach and repeat play are the bottleneck. Current numbers live in the database, not in this file.
+- **Rejected:** "Find the Empty Bay" was built but rejected as too childish. Keep interactive content serious in tone.
+- **Ideas not yet built:** a single-bid Price the Deal, a real-data market explorer, and a mark-to-market value/yield slider.
+
+## Open items
+- [ ] Build the single-bid version of Price the Deal (plan first, preview before going live).
+- [ ] Start the daily loop: a morning post with today's deal, and a reply the next day with the price.
+- [ ] Optional: set the `STATS_KEY` secret in Cloudflare to unlock the stats page.
+- [ ] Register the site with Google Search Console and Bing Webmaster Tools and submit the sitemap.
+
+## Changelog
+- **2026-11-29:** Created this file. Added site visit tracking (`v.js`, `views` table, visits on the stats page). Connected Cloudflare to Claude for reading stats. The owner is fine with the account being linked to him.
+- **2026-11-20:** Price the Deal backend (D1, analytics, email gate, bid sheet) went live, Find the Empty Bay was rejected, and the launch post went out.
+- **2026-11-10:** Homepage links to /play (a header link plus a band above Notes).
+- **2026-11-09:** SEO plan: Search Console, Bing Webmaster Tools and a sitemap.
+- **2026-08-29:** Original "operator's desk" landing page direction, built with Grok.
