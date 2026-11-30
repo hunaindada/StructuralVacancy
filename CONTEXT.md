@@ -3,7 +3,7 @@
 Shared brief for any AI tool (Claude, Duet, Grok) working on @StructuralVac or structuralvacancy.com.
 Lives at CONTEXT.md in the site repo. The live site doesn't serve it, but the repo is public on GitHub, so keep secrets and anything private out of it. Read this first. Update the Changelog and Open Items at the end of every work session.
 
-Last updated: 2026-11-29
+Last updated: 2026-11-30
 
 ## What it is
 - **@StructuralVac** on X: CRE "water cooler" desk account on U.S. industrial real estate, especially small-bay and shallow-bay.
@@ -31,7 +31,7 @@ Last updated: 2026-11-29
 
 ## Site
 - **Hosting:** Cloudflare Pages project `structuralvacancy`. It deploys from GitHub `hunaindada/structuralvacancy` branch `main` with no build step; every file in the repo is served as is. A redeploy takes about 75 seconds after a push.
-- **Pages:** `index.html` (homepage; keep Notes to one row), `notes.html`, one HTML file per note, `play.html` (/play), `sitemap.xml`, `robots.txt`, `og.jpg`. Most pages are bundled files; `play.html` is plain HTML.
+- **Pages:** `index.html` (homepage; keep Notes to one row of the four newest), `notes.html`, one HTML file per note, `play.html` (/play), `sitemap.xml`, `robots.txt`, `og.jpg`. Most pages are bundled files; `play.html` is plain HTML.
 - **Backend:** Cloudflare Pages Functions in `functions/api/` (`e.js` game events, page visits and email signups, `crowd.js` bid sheet, `stats.js` private stats). D1 database `price-the-deal` bound as `DB`, with tables `events`, `emails` and `views`.
 - **Visit tracking:** every page loads `/v.js` in its `<head>`, which logs one row per page view to `views` (path, referring site, anonymous browser ID). Any new page needs the same `<script src="/v.js"></script>` line. Counting began 2026-11-29. Opening any page once with `?me=1` stops counting that browser.
 - **Analytics:** Cloudflare Web Analytics is also on for the whole site, but it can only be read in the Cloudflare dashboard.
@@ -48,12 +48,15 @@ Last updated: 2026-11-29
 - **Ideas not yet built:** a single-bid Price the Deal, a real-data market explorer, and a mark-to-market value/yield slider.
 
 ## Open items
+- [ ] Under 50k No. 4 is due in January: Dallas 50,000 SF or less vacancy against 5.4 percent, Seguin preleasing, and whether the Altus cap rate spread holds.
+- [ ] Draft X posts for the two new notes still need the owner's rewrite and go-ahead.
 - [ ] Build the single-bid version of Price the Deal (plan first, preview before going live).
 - [ ] Start the daily loop: a morning post with today's deal, and a reply the next day with the price.
 - [ ] Optional: set the `STATS_KEY` secret in Cloudflare to unlock the stats page.
 - [ ] Register the site with Google Search Console and Bing Webmaster Tools and submit the sitemap.
 
 ## Changelog
+- **2026-11-30:** Added two notes: `under-50k-dec-2026` (Under 50k No. 3, the small-bay cap rate spread) and `small-bay-tenant-survey` (first Main Street bridge note, NFIB data against the small-bay rent roll). Updated the homepage row, `notes.html` and the sitemap. New notes are made by copying the newest note file and swapping the text inside its bundled template.
 - **2026-11-29:** Created this file. Added site visit tracking (`v.js`, `views` table, visits on the stats page). Connected Cloudflare to Claude for reading stats. The owner is fine with the account being linked to him.
 - **2026-11-20:** Price the Deal backend (D1, analytics, email gate, bid sheet) went live, Find the Empty Bay was rejected, and the launch post went out.
 - **2026-11-10:** Homepage links to /play (a header link plus a band above Notes).
