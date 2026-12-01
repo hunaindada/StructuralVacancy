@@ -42,20 +42,21 @@ Last updated: 2026-11-30
 ## Price the Deal (/play)
 - One composite industrial deal a day, with 30 deals across 27 markets. Players read the tear sheet and the generated site sketch, then bid the price per SF (within 3% wins).
 - **Features:** regional color accents, Challenge a friend, real public comps shown after the award, a market picker, an email gate after 3 free plays, event tracking, and a bid sheet that stays hidden until 5 or more players finish a deal.
-- **Known issue:** five bids is too easy. Through 2026-11-29 nobody had lost a daily deal. A single-bid version is the planned fix.
+- **Locked (2026-12-01):** the owner considers the game finished as it stands. Do not change its rules, scoring or look. Bug fixes and new deals are fine. The locked version is tagged `price-the-deal-v1` in git. New games get their own pages; they do not replace or alter this one.
+- **Known trade-off:** five bids makes the daily deal easy (through 2026-11-29 nobody had lost one). The owner has chosen to keep it that way.
 - **Where it stands (2026-11-29):** nearly all players came on launch day and few returned. The email box converts well but few people reach it. Reach and repeat play are the bottleneck. Current numbers live in the database, not in this file.
 - **Rejected:** "Find the Empty Bay" was built but rejected as too childish. Keep interactive content serious in tone.
-- **Ideas not yet built:** a single-bid Price the Deal, a real-data market explorer, and a mark-to-market value/yield slider.
+- **Brainstorm in progress (2026-12-01), goal is new X followers:** kept so far are three new games (Higher or Lower, Find the Broker Math, a lease-up simulator), two tools (a cap-rate move slider, a monthly small-bay market ranking) and two X formats (head-to-head between two accounts, follower votes). Dropped: a single-bid version, a handle leaderboard, an X-only reveal, market cards and guest-written deals. Nothing is built yet.
 
 ## Open items
 - [ ] Under 50k No. 4 is due in January: Dallas 50,000 SF or less vacancy against 5.4 percent, Seguin preleasing, and whether the Altus cap rate spread holds.
 - [ ] Draft X posts for the two new notes still need the owner's rewrite and go-ahead.
-- [ ] Build the single-bid version of Price the Deal (plan first, preview before going live).
 - [ ] Start the daily loop: a morning post with today's deal, and a reply the next day with the price.
 - [ ] Optional: set the `STATS_KEY` secret in Cloudflare to unlock the stats page.
 - [ ] Register the site with Google Search Console and Bing Webmaster Tools and submit the sitemap.
 
 ## Changelog
+- **2026-12-01:** Price the Deal locked as the final original version (tag `price-the-deal-v1`). Single-bid plan dropped. Brainstorm started on new games and X formats aimed at follower growth.
 - **2026-11-30:** Added two notes: `under-50k-dec-2026` (Under 50k No. 3, the small-bay cap rate spread) and `small-bay-tenant-survey` (first Main Street bridge note, NFIB data against the small-bay rent roll). Updated the homepage row, `notes.html` and the sitemap. New notes are made by copying the newest note file and swapping the text inside its bundled template.
 - **2026-11-29:** Created this file. Added site visit tracking (`v.js`, `views` table, visits on the stats page). Connected Cloudflare to Claude for reading stats. The owner is fine with the account being linked to him.
 - **2026-11-20:** Price the Deal backend (D1, analytics, email gate, bid sheet) went live, Find the Empty Bay was rejected, and the launch post went out.
