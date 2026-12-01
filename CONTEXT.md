@@ -42,7 +42,7 @@ Last updated: 2026-11-30
 ## Price the Deal (/play)
 - One composite industrial deal a day, with 30 deals across 27 markets. Players read the tear sheet and the generated site sketch, then bid the price per SF (within 3% wins).
 - **Features:** regional color accents, Challenge a friend, real public comps shown after the award, a market picker, an email gate after 3 free plays, event tracking, and a bid sheet that stays hidden until 5 or more players finish a deal.
-- **Locked (2026-12-01):** the owner considers the game finished as it stands. Do not change its rules, scoring or look. Bug fixes and new deals are fine. The locked version is tagged `price-the-deal-v1` in git. New games get their own pages; they do not replace or alter this one.
+- **Locked (2026-12-01):** the owner considers the game finished as it stands. Do not change its rules, scoring or look. Bug fixes and new deals are fine. The locked version is `play.html` and `functions/api/` as of commit `11809cd` (2026-11-29). New games get their own pages; they do not replace or alter this one.
 - **Known trade-off:** five bids makes the daily deal easy (through 2026-11-29 nobody had lost one). The owner has chosen to keep it that way.
 - **Where it stands (2026-11-29):** nearly all players came on launch day and few returned. The email box converts well but few people reach it. Reach and repeat play are the bottleneck. Current numbers live in the database, not in this file.
 - **Rejected:** "Find the Empty Bay" was built but rejected as too childish. Keep interactive content serious in tone.
@@ -56,7 +56,7 @@ Last updated: 2026-11-30
 - [ ] Register the site with Google Search Console and Bing Webmaster Tools and submit the sitemap.
 
 ## Changelog
-- **2026-12-01:** Price the Deal locked as the final original version (tag `price-the-deal-v1`). Single-bid plan dropped. Brainstorm started on new games and X formats aimed at follower growth.
+- **2026-12-01:** Price the Deal locked as the final original version (commit `11809cd`). Single-bid plan dropped. Brainstorm started on new games and X formats aimed at follower growth.
 - **2026-11-30:** Added two notes: `under-50k-dec-2026` (Under 50k No. 3, the small-bay cap rate spread) and `small-bay-tenant-survey` (first Main Street bridge note, NFIB data against the small-bay rent roll). Updated the homepage row, `notes.html` and the sitemap. New notes are made by copying the newest note file and swapping the text inside its bundled template.
 - **2026-11-29:** Created this file. Added site visit tracking (`v.js`, `views` table, visits on the stats page). Connected Cloudflare to Claude for reading stats. The owner is fine with the account being linked to him.
 - **2026-11-20:** Price the Deal backend (D1, analytics, email gate, bid sheet) went live, Find the Empty Bay was rejected, and the launch post went out.
