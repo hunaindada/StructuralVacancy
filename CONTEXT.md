@@ -46,7 +46,10 @@ Last updated: 2026-11-30
 - **Known trade-off:** five bids makes the daily deal easy (through 2026-11-29 nobody had lost one). The owner has chosen to keep it that way.
 - **Where it stands (2026-11-29):** nearly all players came on launch day and few returned. The email box converts well but few people reach it. Reach and repeat play are the bottleneck. Current numbers live in the database, not in this file.
 - **Rejected:** "Find the Empty Bay" was built but rejected as too childish. Keep interactive content serious in tone.
-- **Brainstorm in progress (2026-12-01), goal is new X followers:** kept so far are three new games (Higher or Lower, Find the Broker Math, a lease-up simulator), two tools (a cap-rate move slider, a monthly small-bay market ranking) and two X formats (head-to-head between two accounts, follower votes). Dropped: a single-bid version, a handle leaderboard, an X-only reveal, market cards and guest-written deals. Nothing is built yet.
+- **New games plan (2026-12-02), goal is new X followers:** phased, small builds first. (1) Find the Broker Math: an offering-memo page with one stretched number, three taps. (2) A cap-rate move slider. (3) Higher or Lower, reusing the 30 deals. (4) Head-to-head between two X accounts on a Price the Deal deal. (5) A monthly small-bay market ranking from cited public reports, starting January. (6) A lease-up simulator, held back as the email-capture milestone until the audience is larger. Follower polls can run any time. Dropped: a single-bid version, a handle leaderboard, an X-only reveal, market cards and guest-written deals.
+- **Each game gets its own look.** Shared across all of them: the top bar and footer, the voice, and the shape of the result text. Find the Broker Math uses an "industrial label" look (white or black ground, heavy caps, safety orange, broker claims in quotation marks) with a light/dark switch.
+- **Find the Broker Math status:** a playable ten-page preview exists outside this repo. Not live. Still needed: the owner's read of the ten answers, a review by his Grok agents, the final address (placeholder is /math), play tracking and a games page.
+- **Review step before a game launches:** the owner sends the build and a brief to two of his Grok agents, Cole (StructuralVac) and Sloan (chief of staff), and brings their notes back. He approves every final decision.
 
 ## Open items
 - [ ] Under 50k No. 4 is due in January: Dallas 50,000 SF or less vacancy against 5.4 percent, Seguin preleasing, and whether the Altus cap rate spread holds.
@@ -56,6 +59,7 @@ Last updated: 2026-11-30
 - [ ] Register the site with Google Search Console and Bing Webmaster Tools and submit the sitemap.
 
 ## Changelog
+- **2026-12-02:** New games plan agreed and phased. Find the Broker Math preview built in its own label look. Visit tracking confirmed recording real visits.
 - **2026-12-01:** Price the Deal locked as the final original version (commit `11809cd`). Single-bid plan dropped. Brainstorm started on new games and X formats aimed at follower growth.
 - **2026-11-30:** Added two notes: `under-50k-dec-2026` (Under 50k No. 3, the small-bay cap rate spread) and `small-bay-tenant-survey` (first Main Street bridge note, NFIB data against the small-bay rent roll). Updated the homepage row, `notes.html` and the sitemap. New notes are made by copying the newest note file and swapping the text inside its bundled template.
 - **2026-11-29:** Created this file. Added site visit tracking (`v.js`, `views` table, visits on the stats page). Connected Cloudflare to Claude for reading stats. The owner is fine with the account being linked to him.
