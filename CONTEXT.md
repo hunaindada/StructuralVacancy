@@ -37,6 +37,7 @@ Last updated: 2026-11-30
 - **Analytics:** Cloudflare Web Analytics is also on for the whole site, but it can only be read in the Cloudflare dashboard.
 - **Reading the numbers:** Claude reads the D1 database directly through the Cloudflare connector, from any device. `/api/stats?key=...` shows the same numbers as a page once the `STATS_KEY` secret is set.
 - **CONTEXT.md:** `_redirects` sends requests for it to the homepage, so it never shows up on the live site.
+- **Page titles:** the `<title>` and `og:title` (in the head and inside the bundled template) use a plain hyphen, never an em or en dash, e.g. `Price the Deal - Structural Vacancy`. Owner's call (2026-12-02): em dashes in tab titles read as AI.
 - **Commits:** end with a `Co-Authored-By:` line for the AI that made the change.
 
 ## Price the Deal (/play)
@@ -59,6 +60,7 @@ Last updated: 2026-11-30
 - [ ] Register the site with Google Search Console and Bing Webmaster Tools and submit the sitemap.
 
 ## Changelog
+- **2026-12-02:** Swapped em dashes in every page title and og:title for plain hyphens.
 - **2026-12-02:** New games plan agreed and phased. Find the Broker Math preview built in its own label look. Visit tracking confirmed recording real visits.
 - **2026-12-01:** Price the Deal locked as the final original version (commit `11809cd`). Single-bid plan dropped. Brainstorm started on new games and X formats aimed at follower growth.
 - **2026-11-30:** Added two notes: `under-50k-dec-2026` (Under 50k No. 3, the small-bay cap rate spread) and `small-bay-tenant-survey` (first Main Street bridge note, NFIB data against the small-bay rent roll). Updated the homepage row, `notes.html` and the sitemap. New notes are made by copying the newest note file and swapping the text inside its bundled template.
