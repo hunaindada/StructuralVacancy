@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find the Broker Math - Structural Vacancy</title>
+<link rel="canonical" href="https://www.structuralvacancy.com/math">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Structural Vacancy">
+<meta property="og:title" content="Find the Broker Math">
+<meta property="og:description" content="One page from a made-up offering memo. One number on it is doing all the work. Three taps to find it.">
+<meta property="og:url" content="https://www.structuralvacancy.com/math">
+<meta property="og:image" content="https://www.structuralvacancy.com/og-math.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@StructuralVac">
+<meta name="twitter:image" content="https://www.structuralvacancy.com/og-math.jpg">
+<meta name="description" content="One page from a made-up offering memorandum a day. One number is doing all the work. Find it in three taps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Industrial label: white ground, heavy black caps, thick rules, one safety-orange accent. Broker claims sit in quotation marks. */
+html,body{margin:0;padding:0}
+[hidden]{display:none!important}
+:root{--bg:#ffffff;--fg:#0a0a0a;--mute:#6b6b6b;--soft:#f2f2f2;--accent:#ff5a00;--on-accent:#0a0a0a;
+  --sans:'Archivo','Helvetica Neue',Arial,sans-serif;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0a0a0a;--fg:#ffffff;--mute:#9a9a9a;--soft:#1c1c1c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a0a0a;--fg:#ffffff;--mute:#9a9a9a;--soft:#1c1c1c;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;border-radius:0;margin:0}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.mono{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.frame{max-width:1120px;margin:0 auto}
+.pad{padding-left:24px;padding-right:24px}
+
+.site{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;border-bottom:2px solid var(--fg)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:16px;height:16px;flex:none}
+.tools{display:flex;align-items:center;gap:14px}
+.theme{background:transparent;border:2px solid var(--fg);padding:0 10px;min-height:32px}
+.theme:hover{background:var(--fg);color:var(--bg)}
+.handle{text-decoration:none;white-space:nowrap}
+@media (max-width:440px){.handle{display:none}}
+.memobar{background:var(--fg);color:var(--bg);display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:12px;padding-bottom:12px;font-size:12px;font-weight:800;letter-spacing:.14em}
+.memobar .mono{font-size:12px}
+.kick{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px;border-bottom:2px solid var(--fg)}
+
+.hero{display:flex;flex-direction:column}
+.hero .in{padding-top:26px;padding-bottom:22px;display:flex;flex-direction:column;gap:14px}
+.word{margin:0;font-weight:900;font-size:76px;line-height:.92;letter-spacing:-.02em;white-space:nowrap}
+.sub{margin:0;font-size:17px;font-weight:800;letter-spacing:.02em;line-height:1.25;text-transform:uppercase;text-wrap:balance}
+.gfx{display:flex;flex-direction:column;gap:6px}
+.cap{display:flex;justify-content:space-between;gap:12px}
+.cells{display:grid;gap:3px}
+.cells i{display:block;height:34px;border:2px solid var(--fg);background:var(--fg)}
+.cells i.v{background:var(--bg);border-color:var(--accent)}
+.cells i.m{background:var(--accent);border-color:var(--accent)}
+.bars{display:flex;flex-direction:column;gap:6px}
+.bar{display:grid;grid-template-columns:104px minmax(0,1fr) auto;align-items:center;gap:10px}
+.bar .t{height:22px;background:var(--fg)}
+.bar b{font-weight:900;font-size:15px;white-space:nowrap}
+.term{display:flex;height:34px;border:2px solid var(--fg)}
+.term .f{background:var(--fg)}
+.term .r{flex:1;background:var(--bg);outline:2px solid var(--accent);outline-offset:-4px}
+.call{margin:0;background:var(--accent);color:var(--on-accent);padding-top:14px;padding-bottom:14px;font-size:15px;font-weight:800;letter-spacing:.04em;line-height:1.3;text-transform:uppercase}
+
+.rows{list-style:none;margin:0;padding:0}
+.row{display:grid;grid-template-columns:26px minmax(0,1fr) auto;align-items:center;column-gap:10px;width:100%;min-height:64px;padding:8px 10px;text-align:left;background:var(--bg);color:var(--fg);border:0;border-bottom:2px solid var(--fg)}
+.row .k{display:flex;flex-direction:column;gap:3px}
+.row .k b{font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;line-height:1.2}
+.row .v{font-weight:900;font-size:24px;letter-spacing:-.01em;white-space:nowrap;text-transform:uppercase}
+.row .v.m{font-size:19px}.row .v.s{font-size:15px;letter-spacing:0}
+.row:not(:disabled):hover{background:var(--soft)}
+.row:disabled{cursor:default}
+.row.miss{color:var(--mute)}
+.row.miss .v{text-decoration:line-through}
+.row.hit{background:var(--accent);color:var(--on-accent)}
+.taps{display:flex;align-items:center;gap:10px;padding-top:18px;padding-bottom:22px}
+.pip{width:22px;height:22px;border:2px solid var(--fg);background:var(--bg)}
+.pip.miss{background:var(--fg)}
+.pip.hit{background:var(--accent)}
+
+.result{padding-bottom:26px}
+.tagbox{border:3px solid var(--fg)}
+.taghead{background:var(--accent);color:var(--on-accent);display:flex;align-items:center;gap:14px;padding:14px 16px;border-bottom:3px solid var(--fg)}
+.hole{width:22px;height:22px;border-radius:50%;background:var(--bg);border:3px solid #0a0a0a;flex:none}
+.verdict{font-size:30px;font-weight:900;letter-spacing:-.01em;line-height:1}
+.taghead .mono{margin-left:auto;text-align:right}
+.tagbody{padding:18px 16px;display:grid;gap:16px}
+.tagbody h2{margin:0;font-size:26px;font-weight:900;line-height:1.02;letter-spacing:-.01em;text-transform:uppercase}
+.tagbody p{margin:0;font-weight:500;max-width:56ch}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid var(--fg)}
+.stats div{padding:10px;border-left:2px solid var(--fg)}
+.stats div:first-child{border-left:0}
+.stats b{display:block;font-size:24px;font-weight:900;line-height:1.2}
+.share{margin:0;padding:12px;background:var(--soft);font-family:var(--mono);font-size:12px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
+.btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{min-height:52px;padding:0 20px;font-size:14px;font-weight:800;letter-spacing:.14em;border:2px solid var(--fg);background:var(--fg);color:var(--bg)}
+.btn.o{background:var(--bg);color:var(--fg)}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+
+.show{display:flex;flex-direction:column;gap:6px;background:var(--accent);color:var(--on-accent);padding:14px 16px}
+.show b{font-size:46px;font-weight:900;line-height:1;letter-spacing:-.02em;text-transform:uppercase}
+.x{margin-left:10px;width:40px;height:40px;flex:none;background:var(--on-accent);color:var(--accent);border:0;font-size:26px;font-weight:800;line-height:1}
+.pop{position:fixed;inset:0;z-index:50;display:flex;align-items:flex-end;justify-content:center;background:rgba(10,10,10,.74)}
+.popcard{width:100%;max-width:680px;max-height:92vh;overflow:auto;background:var(--bg);color:var(--fg)}
+.popcard .tagbody{grid-template-columns:minmax(0,1fr);padding:18px 16px}
+.popcard .tagbody .l,.popcard .tagbody .r{display:grid;gap:16px}
+.popcard .tagbody h2{font-size:30px}
+.popcard .verdict{font-size:34px}
+html.locked{overflow:hidden}
+@media (min-width:700px){.pop{align-items:center;padding:24px}.popcard .tagbody{padding:22px}.show b{font-size:60px}}
+.picker{border-top:2px solid var(--fg);padding-top:24px;padding-bottom:28px;display:grid;gap:14px;scroll-margin-top:12px}
+.picker h2{margin:0;font-size:30px;font-weight:900;line-height:1;letter-spacing:-.01em;text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.pk{display:flex;flex-direction:column;gap:2px;text-align:left;min-height:62px;padding:9px 10px;background:var(--bg);border:2px solid var(--fg)}
+.pk b{font-size:14px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.pk:hover{background:var(--soft)}
+.pk.cur{background:var(--fg);color:var(--bg)}
+.pk.done b::after{content:" \2713";color:var(--accent)}
+.foot{border-top:2px solid var(--fg);padding-top:14px;padding-bottom:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (min-width:960px){
+  .frame{border-left:2px solid var(--fg);border-right:2px solid var(--fg)}
+  .pad{padding-left:36px;padding-right:36px}
+  .play{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-bottom:2px solid var(--fg)}
+  .hero{border-right:2px solid var(--fg)}
+  .hero .in{flex:1;padding-top:40px;gap:20px}
+  .word{font-size:150px}
+  .sub{font-size:22px}
+  .cells i,.term{height:48px}
+  .call{font-size:18px;padding-top:20px;padding-bottom:20px}
+  .sheet .rows .row{min-height:72px;padding-left:14px;padding-right:14px}
+  .sheet .rows li:last-child .row{border-bottom:0}
+  .sheet .rows{border-bottom:2px solid var(--fg)}
+  .result{padding-top:32px}
+  .tagbody{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:36px;padding:24px}
+  .tagbody .l,.tagbody .r{display:grid;gap:16px;align-content:start}
+  .tagbody h2{font-size:40px}
+  .verdict{font-size:40px}
+}
+@media (max-width:959px){.tagbody .l,.tagbody .r{display:contents}}
+@media (prefers-reduced-motion:no-preference){.popcard{animation:pop .3s cubic-bezier(.2,.9,.3,1.15) backwards}.pop{animation:fade .2s ease-out backwards}.row.hit{animation:hit .5s ease-out}@keyframes pop{from{opacity:0;transform:translateY(28px) scale(.96)}to{opacity:1;transform:none}}@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes hit{0%{transform:scale(1)}45%{transform:scale(1.03)}100%{transform:scale(1)}}.result{animation:up .35s ease-out backwards}@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}}
+</style>
+<script src="/v.js"></script>
+<script>try{var t=localStorage.getItem("sv-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<div class="frame">
+<header class="site pad mono">
+  <a class="brand" href="/" aria-label="Structural Vacancy home">
+    <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="1" y="1" width="16" height="16"/><path d="M9 1v16M1 9h16"/></svg>
+    <span>Structural Vacancy</span>
+  </a>
+  <div class="tools">
+    <button class="theme mono" id="theme" type="button" aria-label="Switch between light and dark">Dark</button>
+    <a class="handle" href="https://x.com/StructuralVac">@StructuralVac ↗</a>
+  </div>
+</header>
+<div class="memobar pad"><span>"OFFERING MEMORANDUM"</span><span class="mono" id="pageno"></span></div>
+<div class="kick pad mono"><span>Find the Broker Math</span><span id="kick"></span></div>
+
+<main>
+<div class="play">
+  <section class="hero" aria-label="Offering memorandum page">
+    <div class="in pad">
+      <div class="mono" id="anno"></div>
+      <h1 class="word" id="word"></h1>
+      <p class="sub" id="sub"></p>
+      <div class="gfx"><div id="gfx"></div><div class="cap mono"><span id="capL"></span><span id="capR"></span></div></div>
+    </div>
+    <p class="call pad">One number on this page is doing all the work. "Tap it."</p>
+  </section>
+  <section class="sheet">
+    <div class="pad"><ul class="rows" id="rows"></ul></div>
+    <div class="taps pad"><span id="pips" style="display:flex;gap:10px" aria-hidden="true"></span><span class="mono" id="status" role="status" style="font-size:12px;margin-left:4px"></span></div>
+  </section>
+</div>
+
+<section class="result pad" id="result" hidden></section>
+
+<section class="picker pad" id="more">
+  <h2>Ten pages. "Ten kinds of optimism."</h2>
+  <div class="mono" style="font-size:12px">Today's page is the daily one. Every other page is open any time.</div>
+  <div class="pgrid" id="pgrid"></div>
+</section>
+</main>
+
+<footer class="foot pad mono">
+  <span>Made-up deals. Every number is invented, "market" figures included. Not "investment advice."</span>
+  <span><a href="/play">Price the Deal</a> · <a href="/">Notes</a></span>
+</footer>
+</div>
+<div class="pop" id="pop" hidden role="dialog" aria-modal="true" aria-labelledby="popv"><div class="popcard" id="popcard"></div></div>
+
+<script>
+// Each page: one stretched assumption (a = its index in lines), the reason, and three numbers that carry the arithmetic.
+var PAGES=[
+ {tag:"Small bay",mk:"Nashville, TN",short:"84k SF small bay, Nashville",pg:"P. 14 / 62",word:"STABILIZED",anno:"c. 2026 — 86% leased ↓",
+  sub:'84,000 SF of "institutional-quality" shallow bay outside Nashville',
+  gfx:{t:"cells",n:21,v:[6,13,19],l:'"Bays" 01 — 21',r:'18 leased / 3 "available"'},
+  lines:[["In-place occupancy","86%"],["Average lease term","3 yrs"],["Renewal probability","70%"],["Downtime on a turn","4 mos"],["All-in vacancy and credit loss","1.0%"],["Market rent growth","3.0%"],["Exit cap rate","+25 bps"]],a:4,
+  head:'It was the "vacancy" line.',
+  why:"Seven bays roll a year. At 70% renewal about two turn over, four months dark each. That is roughly 3% vacant before anyone misses rent, on a park that is 86% leased today.",
+  stats:[["7","Bays roll / yr"],["2.1","Turn over"],["3.3%",'"Actual" vacancy']]},
+ {tag:"Bulk",mk:"Phoenix, AZ",short:"412k SF bulk, Phoenix",pg:"P. 9 / 48",word:"CORE",anno:"c. 2026 — built 2019, one tenant ↓",
+  sub:'412,000 SF of "irreplaceable" bulk in Southwest Phoenix',
+  gfx:{t:"term",f:56,l:'"Hold" 5 yrs',r:'4 yrs of lease "at exit"'},
+  lines:[["Going-in cap rate","5.6%"],["Remaining lease term","9 yrs"],["Rent bumps","3.0%"],["Market rent growth","3.5%"],["Hold period","5 yrs"],["Exit cap rate","5.1%"],["Sale costs at exit","1.5%"]],a:5,
+  head:'It was the "exit cap."',
+  why:"At exit the building is five years older and has four years of lease left, not nine. The model still sells it at a lower cap than it paid. The usual convention is 25 to 50 bps above going-in on a five-year hold. Against 5.85%, a 5.1% exit adds about 15% to the sale price.",
+  stats:[["9 yrs","Lease at purchase"],["4 yrs","Lease at exit"],["+15%","Sale price"]]},
+ {tag:"Small bay",mk:"Fort Worth, TX",short:"118k SF small bay, Fort Worth",pg:"P. 22 / 70",word:"PREDICTABLE",anno:"c. 2026 — 32 bays, built 1986 ↓",
+  sub:'118,000 SF of "low-maintenance" small bay in North Fort Worth',
+  gfx:{t:"bars",max:145,items:[["Assessed",75,"$75"],["Price",145,"$145"]],l:"Per square foot",r:'"Same" tax bill'},
+  lines:[["Purchase price","$145 / SF"],["County assessed value","$75 / SF"],["Combined tax rate","2.2%"],["Year 1 property taxes","Seller's +2%"],["Leases (landlord pays taxes)","Gross"],["Management fee","3.0%"],["Going-in cap rate","6.0%"]],a:3,
+  head:'It was the "tax" line.',
+  why:"The taxes assume the appraisal district never notices the sale. Reassess at 75% of the price and the bill rises about 45%, from $1.65 to about $2.40 a foot. The model has it rising 2%. On gross leases the landlord pays the difference: about 8.5% of NOI.",
+  stats:[["$1.65","Tax / SF now"],["$2.39","At 75% of price"],["8.5%","Of NOI"]]},
+ {tag:"Small bay",mk:"Atlanta, GA",short:"96k SF small bay, Atlanta",pg:"P. 17 / 54",word:"UPSIDE",anno:"c. 2026 — 24 bays, 92% leased ↓",
+  sub:'96,000 SF of small bay with "embedded" rent growth in Northeast Atlanta',
+  gfx:{t:"bars",max:13.5,items:[["In-place",9.4,"$9.40"],["Best lease",11,"$11.00"]],l:"Rent, NNN",r:'What tenants "pay"'},
+  lines:[["In-place rent, average","$9.40"],["Last five leases here","$10.25–$11.00"],["Underwritten market rent","$13.50"],["Rent growth","3.0%"],["Renewal probability","70%"],["TI on new leases","$4.00 / SF"],["Vacancy and credit loss","6.0%"]],a:2,
+  head:'It was the "market" rent.',
+  why:"The park's own recent leases top out at $11.00. The model re-leases every bay at $13.50, about 23% above anything a tenant here has agreed to pay. The best comp for a park is the park.",
+  stats:[["$11.00","Best lease here"],["$13.50",'"Market"'],["+23%","Gap"]]},
+ {tag:"Bulk",mk:"Indianapolis, IN",short:"320k SF spec bulk, Indianapolis",pg:"P. 6 / 36",word:"CLASS A",anno:"c. 2026 — 100% vacant ↓",
+  sub:'320,000 SF of "best-in-class" spec southwest of Indianapolis',
+  gfx:{t:"cells",n:10,v:[0,1,2,3,5,6,7,8,9],m:[4],l:"10 empty buildings",r:'9 rivals + "this one"'},
+  lines:[["Lease-up of the building next door","17 mos"],["Vacant buildings on this road","9"],["Asking rent","$5.75"],["Carry while vacant","$1.90 / SF"],["Lease-up, fully leased by","Month 4"],["Free rent","3 mos"],["TI allowance","$6.00 / SF"]],a:4,
+  head:'It was the "lease-up."',
+  why:"Nine empty competitors on the same road, and the building next door took seventeen months to lease. This one leases in four. If it takes sixteen, that is a year of rent at $5.75 a foot gone, plus $1.90 a foot of taxes and insurance carried with no tenant.",
+  stats:[["9","Empty rivals"],["4 mos",'"Lease-up"'],["$7.65","Lost / SF per extra yr"]]},
+ {tag:"Infill",mk:"Miami, FL",short:"58k SF infill, Miami",pg:"P. 12 / 44",word:"INFILL",anno:"c. 2026 — 3 tenants, built 1978 ↓",
+  sub:'58,000 SF of "supply-constrained" warehouse near Miami airport',
+  gfx:{t:"bars",max:19,items:[["In-place",17.5,"$17.50"],["Market",19,"$19.00"]],l:"Rent, NNN",r:'8% "below market"'},
+  lines:[["In-place rent","$17.50"],["Rent growth, years 1 to 5","7.0%"],["Market rent","$19.00"],["Rent growth, last 3 renewals here","1.8%"],["Renewal probability","75%"],["Vacancy and credit loss","4.0%"],["Exit cap rate","+30 bps"]],a:1,
+  head:'It was the "rent growth."',
+  why:"Seven percent compounded for five years lifts rents 40%, in a building whose last three renewals grew 1.8% a year. At 3% the lift is 16%. The gap flows straight into the exit price.",
+  stats:[["1.8%","Last 3 renewals"],["7.0%",'"Underwritten"'],["+40%","Rents by year 5"]]},
+ {tag:"Multi-tenant",mk:"Columbus, OH",short:"120k SF multi-tenant, Columbus",pg:"P. 31 / 58",word:"WELL-MAINTAINED",anno:'c. 2026 — roof "patched twice" ↓',
+  sub:'120,000 SF of "pride-of-ownership" multi-tenant in Columbus',
+  gfx:{t:"cells",n:28,v:[],l:'"Roof" 1998 — 2026',r:'28 yrs, "original"'},
+  lines:[["In-place occupancy","94%"],["Roof","Original 1998"],["Hold period","5 yrs"],["Rent growth","3.0%"],["Renewal probability","70%"],["Exit cap rate","+25 bps"],["Total capital budget, per year","$0.10 / SF"]],a:6,
+  head:'It was the "capital" budget.',
+  why:"That is the whole capital plan: $12,000 a year, $60,000 over the hold. A 28-year-old roof on 120,000 SF is a replacement, and at even $6 a foot that is $720,000. The next buyer will price it whether this one does or not.",
+  stats:[["$60K","Budget, 5 yrs"],["28 yrs","Roof age"],["$720K","At $6 / SF"]]},
+ {tag:"Flex",mk:"Denver, CO",short:"150k SF flex park, Denver",pg:"P. 11 / 52",word:"VALUE-ADD",anno:"c. 2026 — 18 suites, built 1984 ↓",
+  sub:'150,000 SF of flex with "immediate" upside in Northeast Denver',
+  gfx:{t:"cells",n:18,v:[3,8,12,16],l:'"Suites" 01 — 18',r:'14 leased / 4 "available"'},
+  lines:[["Going-in cap rate","6.9%"],["Purchase price","$20.0M"],["In-place occupancy","78%"],["In-place NOI","$1.02M"],["Year 1 pro forma NOI","$1.38M"],["Rent growth","3.0%"],["Exit cap rate","7.25%"]],a:0,
+  head:'It was the "going-in" cap.',
+  why:"6.9% is the pro forma NOI over the price. It counts rent from suites nobody has leased. On the income that exists today the cap is 5.1%.",
+  stats:[["6.9%",'"Pro forma" cap'],["5.1%","In-place cap"],["22%","Suites empty"]]},
+ {tag:"Single tenant",mk:"Savannah, GA",short:"265k SF cross-dock, Savannah",pg:"P. 8 / 40",word:"CREDIT",anno:"c. 2026 — one tenant, one contract ↓",
+  sub:'265,000 SF cross-dock with a "sticky" tenant near the Port of Savannah',
+  gfx:{t:"term",f:88,l:'"Lease" signed 2018',r:'14 mos "remaining"'},
+  lines:[["Tenant","3PL, one contract"],["Lease expiration","14 mos"],["Renewal probability","95%"],["Downtime if the tenant leaves","9 mos"],["In-place rent","$6.10"],["Market rent","$6.40"],["Going-in cap rate","6.1%"]],a:2,
+  head:'It was the "renewal" odds.',
+  why:"One tenant, one customer contract, fourteen months left. If that contract moves, the building is 100% vacant for nine months. At 95% the model carries about two weeks of expected downtime. That treats an open question as settled.",
+  stats:[["1","Tenant"],["9 mos","Downtime if it leaves"],["2 wks","Downtime modeled"]]},
+ {tag:"Small bay",mk:"Charlotte, NC",short:"150k SF light industrial, Charlotte",pg:"P. 19 / 66",word:"PASS-THROUGH",anno:"c. 2026 — 22 bays, 82% leased ↓",
+  sub:'150,000 SF of "true triple-net" light industrial in Southwest Charlotte',
+  gfx:{t:"cells",n:22,v:[4,10,15,20],l:'"Bays" 01 — 22',r:'18 leased / 4 "available"'},
+  lines:[["In-place occupancy","82%"],["Lease structure","NNN"],["Operating expenses","$3.20 / SF"],["Lease-up of vacant bays","15 mos"],["Rent growth","3.0%"],["Year 1 expense recoveries","100%"],["Management fee","3.0%"]],a:5,
+  head:'It was the "recoveries."',
+  why:"Tenants reimburse their own share. Nobody reimburses the 18% that is empty. On $480,000 of expenses that is about $86,000 a year the landlord pays until the bays lease.",
+  stats:[["18%","Empty"],["$480K","Expenses"],["$86K","Unrecovered / yr"]]}
+];
+var MAX=3,URL_TXT="structuralvacancy.com/math",START=Date.UTC(2026,11,4);
+function $(id){return document.getElementById(id)}
+var LIVE=/(^|\.)structuralvacancy\.com$/.test(location.hostname);
+function track(name,extra){if(!LIVE)return;try{var v=null;try{v=localStorage.getItem("ptd-vid")}catch(e){}
+  var b={name:name,vid:v,page:S.i,day:dayN,mode:S.daily?"daily":"practice"};for(var k in extra)b[k]=extra[k];
+  var body=JSON.stringify(b);if(navigator.sendBeacon)navigator.sendBeacon("/api/bm",body);else fetch("/api/bm",{method:"POST",body:body,keepalive:true})}catch(e){}}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function pad(n){return ("00"+n).slice(-3)}
+var now=new Date(),dayN=Math.max(0,Math.floor((Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())-START)/864e5));
+var DAILY=dayN%PAGES.length;
+var store={get:function(){try{return JSON.parse(localStorage.getItem("fbm-label-v1")||"{}")}catch(e){return {}}},set:function(o){try{localStorage.setItem("fbm-label-v1",JSON.stringify(o))}catch(e){}}};
+var saved=store.get(),S;
+function key(){return S.daily?"d"+dayN:"p"+S.i}
+function load(i,daily){closePop();S={i:i,daily:daily,taps:[],done:false,won:false};var o=saved[key()];if(o&&o.taps){S.taps=o.taps.slice();S.done=!!o.done;S.won=!!o.won}render()}
+function fitWord(){var w=$("word");w.style.fontSize="";var max=w.parentNode.clientWidth-parseFloat(getComputedStyle(w.parentNode).paddingLeft)*2,s=parseFloat(getComputedStyle(w).fontSize);while(w.scrollWidth>max&&s>22){s-=2;w.style.fontSize=s+"px"}}
+function gfx(g){
+  var box=$("gfx");box.innerHTML="";
+  if(g.t==="cells"){var c=el("div","cells");c.style.gridTemplateColumns="repeat("+g.n+",minmax(0,1fr))";
+    for(var i=0;i<g.n;i++){var x=el("i");if(g.v.indexOf(i)>-1)x.className="v";if(g.m&&g.m.indexOf(i)>-1)x.className="m";c.appendChild(x)}box.appendChild(c)}
+  else if(g.t==="bars"){var b=el("div","bars");g.items.forEach(function(it){var r=el("div","bar");r.appendChild(el("span","mono",it[0]));var t=el("span","t");t.style.width=Math.round(it[1]/g.max*100)+"%";r.appendChild(t);r.appendChild(el("b",null,it[2]));b.appendChild(r)});box.appendChild(b)}
+  else{var t2=el("div","term"),f=el("div","f");f.style.width=g.f+"%";t2.appendChild(f);t2.appendChild(el("div","r"));box.appendChild(t2)}
+  $("capL").textContent=g.l;$("capR").textContent=g.r;
+}
+function render(){
+  var p=PAGES[S.i];
+  $("pageno").textContent=p.pg;
+  $("kick").textContent=(S.daily?"No. "+pad(dayN+1):"Practice page")+" — "+p.mk;
+  $("anno").textContent=p.anno;$("word").textContent='"'+p.word+'"';$("sub").textContent=p.sub;
+  gfx(p.gfx);fitWord();
+  var ul=$("rows");ul.innerHTML="";
+  p.lines.forEach(function(l,idx){
+    var li=el("li"),b=el("button","row");b.type="button";
+    var tapped=S.taps.indexOf(idx)>-1,isAns=idx===p.a,hit=isAns&&S.done,miss=tapped&&!isAns;
+    b.appendChild(el("span","mono","0"+(idx+1)));
+    var k=el("span","k");k.appendChild(el("b",null,l[0]));
+    if(hit)k.appendChild(el("span","mono",'"Broker math"'));else if(miss)k.appendChild(el("span","mono",'"Plausible"'));
+    b.appendChild(k);
+    var q='"'+l[1]+'"',v=el("span","v"+(q.length>11?" s":q.length>8?" m":""),q);b.appendChild(v);
+    if(hit)b.classList.add("hit");if(miss)b.classList.add("miss");
+    if(S.done||tapped)b.disabled=true;
+    b.addEventListener("click",function(){tap(idx)});
+    li.appendChild(b);ul.appendChild(li);
+  });
+  var pp=$("pips");pp.innerHTML="";
+  for(var n=0;n<MAX;n++){var s=el("i","pip");if(n<S.taps.length)s.classList.add(S.taps[n]===p.a?"hit":"miss");pp.appendChild(s)}
+  var left=MAX-S.taps.length;
+  $("status").textContent=S.done?(S.won?"Found on tap "+S.taps.length:"Out of taps"):(S.taps.length?'"Plausible." '+left+(left===1?" tap left":" taps left"):"Three taps");
+  var r=$("result");r.innerHTML="";
+  if(S.done){r.hidden=false;r.appendChild(buildTag(p,false))}else r.hidden=true;
+  var g=$("pgrid");g.innerHTML="";
+  PAGES.forEach(function(q,i){var isDaily=i===DAILY,rec=saved[isDaily?"d"+dayN:"p"+i],b=el("button","pk");b.type="button";
+    if(i===S.i)b.classList.add("cur");if(rec&&rec.done)b.classList.add("done");
+    b.appendChild(el("b",null,q.mk));b.appendChild(el("span","mono",q.tag+(isDaily?" · today":"")));
+    b.addEventListener("click",function(){load(i,isDaily);window.scrollTo({top:0,behavior:"smooth"})});g.appendChild(b)});
+}
+function tap(idx){
+  if(S.done||S.taps.indexOf(idx)>-1)return;
+  var p=PAGES[S.i];S.taps.push(idx);
+  if(S.taps.length===1)track("start");
+  if(idx===p.a){S.done=true;S.won=true}else if(S.taps.length>=MAX){S.done=true;S.won=false}
+  saved[key()]={taps:S.taps,done:S.done,won:S.won};store.set(saved);render();
+  if(S.done){track("end",{taps:S.taps.length,won:S.won});setTimeout(openPop,650)}
+}
+function shareText(){var p=PAGES[S.i],sq=S.taps.map(function(t){return t===p.a?"🟧":"⬜"}).join("");
+  return "Find the Broker Math "+(S.daily?"No. "+pad(dayN+1):"(practice)")+" — "+(S.won?S.taps.length:"X")+"/"+MAX+"\n"+sq+"\n"+p.short+"\n"+URL_TXT}
+function copy(note){track("copy",{taps:S.taps.length,won:S.won});
+  function ok(){note.textContent="Copied. Paste it on X."}function no(){note.textContent="Select the box and copy it."}
+  try{navigator.clipboard.writeText(shareText()).then(ok,no)}catch(e){no()}}
+function next(){var n=(S.i+1)%PAGES.length;load(n,n===DAILY);window.scrollTo({top:0,behavior:"smooth"})}
+// The result tag. In the pop-out it also restates the stretched line in large type.
+function buildTag(p,inPop){
+  var box=el("div","tagbox"),head=el("div","taghead");head.appendChild(el("div","hole"));
+  var v=el("div","verdict",S.won?'"FOUND"':'"MISSED"');if(inPop)v.id="popv";head.appendChild(v);
+  head.appendChild(el("div","mono",S.won?"Tap "+S.taps.length+" of "+MAX:MAX+" taps used"));
+  if(inPop){var x=el("button","x","\u00d7");x.type="button";x.id="popx";x.setAttribute("aria-label","Close");x.addEventListener("click",closePop);head.appendChild(x)}
+  box.appendChild(head);
+  var body=el("div","tagbody"),L=el("div","l"),R=el("div","r");
+  if(inPop){var line=p.lines[p.a],sh=el("div","show");sh.appendChild(el("span","mono","0"+(p.a+1)+" \u2014 "+line[0]));sh.appendChild(el("b",null,'"'+line[1]+'"'));L.appendChild(sh)}
+  L.appendChild(el("h2",null,p.head));L.appendChild(el("p",null,p.why));
+  var st=el("div","stats");p.stats.forEach(function(q){var d=el("div");d.appendChild(el("b",null,q[0]));d.appendChild(el("span","mono",q[1]));st.appendChild(d)});R.appendChild(st);
+  R.appendChild(el("pre","share",shareText()));
+  var btns=el("div","btns"),c=el("button","btn",'"COPY RESULT"'),n=el("button","btn o",'"NEXT PAGE"'),note=el("span","mono");
+  c.type="button";n.type="button";note.setAttribute("role","status");
+  c.addEventListener("click",function(){copy(note)});n.addEventListener("click",next);
+  btns.appendChild(c);btns.appendChild(n);
+  if(inPop){var see=el("button","btn o",'"SEE THE PAGE"');see.type="button";see.addEventListener("click",closePop);btns.appendChild(see)}
+  btns.appendChild(note);R.appendChild(btns);
+  body.appendChild(L);body.appendChild(R);box.appendChild(body);return box;
+}
+var lastFocus=null;
+function openPop(){if(!S.done)return;var pop=$("pop"),card=$("popcard");card.innerHTML="";card.appendChild(buildTag(PAGES[S.i],true));
+  lastFocus=document.activeElement;pop.hidden=false;document.documentElement.classList.add("locked");var x=$("popx");if(x)x.focus()}
+function closePop(){var pop=$("pop");if(!pop||pop.hidden)return;pop.hidden=true;document.documentElement.classList.remove("locked");
+  if(lastFocus&&lastFocus.focus)try{lastFocus.focus()}catch(e){}}
+$("pop").addEventListener("click",function(e){if(e.target===this)closePop()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closePop()});
+(function(){var root=document.documentElement,btn=$("theme");
+  function cur(){var t=root.getAttribute("data-theme");if(t)return t;return window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}
+  function paint(){btn.textContent=cur()==="dark"?"Light":"Dark"}
+  btn.addEventListener("click",function(){var n=cur()==="dark"?"light":"dark";root.setAttribute("data-theme",n);try{localStorage.setItem("sv-theme",n)}catch(e){}paint()});paint()})();
+window.addEventListener("resize",fitWord);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitWord);
+load(DAILY,true);
+</script>
+</body>
+</html>

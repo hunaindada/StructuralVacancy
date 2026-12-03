@@ -49,8 +49,8 @@ Last updated: 2026-11-30
 - **Rejected:** "Find the Empty Bay" was built but rejected as too childish. Keep interactive content serious in tone.
 - **New games plan (2026-12-02), goal is new X followers:** phased, small builds first. (1) Find the Broker Math: an offering-memo page with one stretched number, three taps. (2) A cap-rate move slider. (3) Higher or Lower, reusing the 30 deals. (4) Head-to-head between two X accounts on a Price the Deal deal. (5) A monthly small-bay market ranking from cited public reports, starting January. (6) A lease-up simulator, held back as the email-capture milestone until the audience is larger. Follower polls can run any time. Dropped: a single-bid version, a handle leaderboard, an X-only reveal, market cards and guest-written deals.
 - **Each game gets its own look.** Shared across all of them: the top bar and footer, the voice, and the shape of the result text. Find the Broker Math uses an "industrial label" look (white or black ground, heavy caps, safety orange, broker claims in quotation marks) with a light/dark switch.
-- **Find the Broker Math status:** a playable ten-page preview exists outside this repo. Not live. Still needed: the owner's read of the ten answers, a review by his Grok agents, the final address (placeholder is /math), play tracking and a games page.
-- **Review step before a game launches:** the owner sends the build and a brief to two of his Grok agents, Cole (StructuralVac) and Sloan (chief of staff), and brings their notes back. He approves every final decision.
+- **Find the Broker Math (/math):** live since 2026-12-03, launch post planned for 2026-12-04. `math.html` is one plain HTML file with ten made-up pages; numbering starts at No. 001 on 2026-12-04 (Nashville) and rotates daily. Three taps, then a result pop-out with the reasoning and a result to copy. Plays are logged by `functions/api/bm.js` to the `bm_events` table (first tap, finish, copied result), kept separate from Price the Deal's backend. Link card image is `og-math.jpg`. Every number is invented, and facts are written about the building, not as statistics about a real market. The Fort Worth page assumes reassessment at 75% of the price, per the owner.
+- **Review before a game launches:** Claude reviews the answers for defensibility and checks conventions against outside sources; the owner approves. An optional second opinion from his Grok agents was dropped for this game.
 
 ## Open items
 - [ ] Under 50k No. 4 is due in January: Dallas 50,000 SF or less vacancy against 5.4 percent, Seguin preleasing, and whether the Altus cap rate spread holds.
@@ -60,6 +60,7 @@ Last updated: 2026-11-30
 - [ ] Register the site with Google Search Console and Bing Webmaster Tools and submit the sitemap.
 
 ## Changelog
+- **2026-12-03:** Find the Broker Math went live at /math with play tracking, a link card and a homepage band. Answers reviewed and six pages revised first.
 - **2026-12-02:** Swapped em dashes in every page title and og:title for plain hyphens.
 - **2026-12-02:** New games plan agreed and phased. Find the Broker Math preview built in its own label look. Visit tracking confirmed recording real visits.
 - **2026-12-01:** Price the Deal locked as the final original version (commit `11809cd`). Single-bid plan dropped. Brainstorm started on new games and X formats aimed at follower growth.
