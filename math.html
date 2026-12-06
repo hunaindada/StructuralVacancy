@@ -200,10 +200,10 @@ html.locked{overflow:hidden}
 <script>
 // Each page: one stretched assumption (a = its index in lines), the reason, and three numbers that carry the arithmetic.
 var PAGES=[
- {tag:"Small bay",mk:"Nashville, TN",short:"84k SF small bay, Nashville",pg:"P. 14 / 62",word:"STABILIZED",anno:"c. 2026 — 86% leased ↓",
+ {tag:"Small bay",mk:"Nashville, TN",short:"84k SF small bay, Nashville",pg:"P. 14 / 62",word:"STABILIZED",anno:"c. 2026 — 21 bays, 86% leased ↓",
   sub:'84,000 SF of "institutional-quality" shallow bay outside Nashville',
   gfx:{t:"cells",n:21,v:[6,13,19],l:'"Bays" 01 — 21',r:'18 leased / 3 "available"'},
-  lines:[["In-place occupancy","86%"],["Average lease term","3 yrs"],["Renewal probability","70%"],["Downtime on a turn","4 mos"],["All-in vacancy and credit loss","1.0%"],["Market rent growth","3.0%"],["Exit cap rate","+25 bps"]],a:4,
+  lines:[["In-place occupancy","86%"],["Average lease term","3 yrs"],["Renewal probability","70%"],["Downtime on a turn","4 mos"],["All-in vacancy and credit loss (incl. downtime)","1.0%"],["Market rent growth","3.0%"],["Exit cap rate","+25 bps"]],a:4,
   head:'It was the "vacancy" line.',
   why:"Seven bays roll a year. At 70% renewal about two turn over, four months dark each. That is roughly 3% vacant before anyone misses rent, on a park that is 86% leased today.",
   stats:[["7","Bays roll / yr"],["2.1","Turn over"],["3.3%",'"Actual" vacancy']]},
@@ -219,8 +219,8 @@ var PAGES=[
   gfx:{t:"bars",max:145,items:[["Assessed",75,"$75"],["Price",145,"$145"]],l:"Per square foot",r:'"Same" tax bill'},
   lines:[["Purchase price","$145 / SF"],["County assessed value","$75 / SF"],["Combined tax rate","2.2%"],["Year 1 property taxes","Seller's +2%"],["Leases (landlord pays taxes)","Gross"],["Management fee","3.0%"],["Going-in cap rate","6.0%"]],a:3,
   head:'It was the "tax" line.',
-  why:"The taxes assume the appraisal district never notices the sale. Reassess at 75% of the price and the bill rises about 45%, from $1.65 to about $2.40 a foot. The model has it rising 2%. On gross leases the landlord pays the difference: about 8.5% of NOI.",
-  stats:[["$1.65","Tax / SF now"],["$2.39","At 75% of price"],["8.5%","Of NOI"]]},
+  why:"The taxes assume the appraisal district never notices the sale. Even at 75% of the price, the bill rises about 45%, from $1.65 to about $2.39 a foot. The model has it rising 2%. On gross leases the landlord pays the difference: about 8% of NOI.",
+  stats:[["$1.65","Tax / SF now"],["$2.39","At 75% of price"],["8%","Of NOI"]]},
  {tag:"Small bay",mk:"Atlanta, GA",short:"96k SF small bay, Atlanta",pg:"P. 17 / 54",word:"UPSIDE",anno:"c. 2026 — 24 bays, 92% leased ↓",
   sub:'96,000 SF of small bay with "embedded" rent growth in Northeast Atlanta',
   gfx:{t:"bars",max:13.5,items:[["In-place",9.4,"$9.40"],["Best lease",11,"$11.00"]],l:"Rent, NNN",r:'What tenants "pay"'},
