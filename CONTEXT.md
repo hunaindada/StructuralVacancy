@@ -32,7 +32,7 @@ Last updated: 2026-11-30
 ## Site
 - **Hosting:** Cloudflare Pages project `structuralvacancy`. It deploys from GitHub `hunaindada/structuralvacancy` branch `main` with no build step; every file in the repo is served as is. A redeploy takes about 75 seconds after a push.
 - **Pages:** `index.html` (homepage; keep Notes to one row of the four newest), `notes.html`, one HTML file per note, `play.html` (/play), `sitemap.xml`, `robots.txt`, `og.jpg`. Most pages are bundled files; `play.html` is plain HTML.
-- **Backend:** Cloudflare Pages Functions in `functions/api/` (`e.js` game events, page visits and email signups, `crowd.js` bid sheet, `stats.js` private stats). D1 database `price-the-deal` bound as `DB`, with tables `events`, `emails` and `views`.
+- **Backend:** Cloudflare Pages Functions in `functions/api/` (`e.js` game events, page visits and email signups, `crowd.js` bid sheet, `stats.js` private stats). D1 database `price-the-deal` bound as `DB`, with tables `events`, `emails` and `views` (plus `outbound_clicks` once the outbound-click tracking is merged, see README.md).
 - **Visit tracking:** every page loads `/v.js` in its `<head>`, which logs one row per page view to `views` (path, referring site, anonymous browser ID). Any new page needs the same `<script src="/v.js"></script>` line. Counting began 2026-11-29. Opening any page once with `?me=1` stops counting that browser.
 - **Analytics:** Cloudflare Web Analytics is also on for the whole site, but it can only be read in the Cloudflare dashboard.
 - **Reading the numbers:** Claude reads the D1 database directly through the Cloudflare connector, from any device. `/api/stats?key=...` shows the same numbers as a page once the `STATS_KEY` secret is set.
@@ -60,6 +60,7 @@ Last updated: 2026-11-30
 - [ ] Register the site with Google Search Console and Bing Webmaster Tools and submit the sitemap.
 
 ## Changelog
+- **2026-12-09:** Outbound link click tracking built on branch `outbound-clicks` (not merged): `v.js` sends clicks to external links, `/api/e` stores them in a new `outbound_clicks` table. Preview deploys write to the separate `price-the-deal-preview` database.
 - **2026-12-03:** Find the Broker Math went live at /math with play tracking, a link card and a homepage band. Answers reviewed and six pages revised first.
 - **2026-12-02:** Swapped em dashes in every page title and og:title for plain hyphens.
 - **2026-12-02:** New games plan agreed and phased. Find the Broker Math preview built in its own label look. Visit tracking confirmed recording real visits.

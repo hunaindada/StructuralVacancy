@@ -1,10 +1,12 @@
-// POST /api/e  records a game event, a page visit or an email signup.  GET /api/e  reports whether storage is connected.
+// POST /api/e  records a game event, a page visit, an outbound link click or an email signup.  GET /api/e  reports whether storage is connected.
 import { json, init } from "./_db.js";
 
 const EVENTS = new Set([
   "game_start", "game_end", "copy_result", "challenge_copy", "challenge_open", "practice_start", "gate_shown",
 ]);
 const ORIGIN = /^https:\/\/([a-z0-9-]+\.)?(structuralvacancy\.com|structuralvacancy\.pages\.dev)$/;
+const BOT = /bot|crawl|spider|slurp|headless|lighthouse|monitor|preview|scrap|fetch|curl|wget|python|java|go-http|axios|okhttp|libwww|httpclient|phantom|puppeteer|playwright/i;
+const DEST = /^[a-z0-9.\-]+(\/[a-z0-9_\-\/.~%+=,:@!$&'()*;]*)?$/;
 const int = (v, lo, hi) => (Number.isInteger(v) && v >= lo && v <= hi ? v : null);
 
 export async function onRequestGet({ env }) {
@@ -48,6 +50,23 @@ export async function onRequestPost({ request, env }) {
       let ref = String(b.ref || "").toLowerCase();
       if (ref.length > 80 || !/^[a-z0-9.\-]+$/.test(ref)) ref = null;
       await env.DB.prepare("INSERT INTO views (ts, path, ref, vid) VALUES (?, ?, ?, ?)").bind(now, path, ref, vid).run();
+      return json({ ok: true });
+    }
+    if (b.t === "outbound") {
+      // Outbound link click: page path, destination host + path, time, coarse country. Bots and posts without a same-site Origin are dropped quietly.
+      const ua = request.headers.get("user-agent") || "";
+      if (!origin || !ua || BOT.test(ua)) return json({ ok: true });
+      const path = String(b.path || "/").toLowerCase().replace(/\.html$/, "").replace(/\/+$/, "") || "/";
+      const dest = String(b.dest || "").toLowerCase().replace(/\/+$/, "");
+      if (path.length > 80 || !/^\/[a-z0-9_\-\/.]*$/.test(path)) return json({ ok: false }, 400);
+      if (dest.length > 200 || !DEST.test(dest)) return json({ ok: false }, 400);
+      const host = dest.split("/")[0];
+      if (/(^|\.)structuralvacancy\.(com|pages\.dev)$/.test(host)) return json({ ok: true });
+      const cc = (request.cf && request.cf.country) || request.headers.get("cf-ipcountry") || "";
+      await env.DB
+        .prepare("INSERT INTO outbound_clicks (ts, path, dest_host, dest, country) VALUES (?, ?, ?, ?, ?)")
+        .bind(now, path, host, dest, /^[A-Z]{2}$/.test(cc) ? cc : null)
+        .run();
       return json({ ok: true });
     }
     if (b.t === "event" && EVENTS.has(b.name)) {
