@@ -1,0 +1,27 @@
+@font-face{font-family:Instrument;src:url(instrument-serif-latin-400-normal.woff2)}
+@font-face{font-family:Plex;src:url(ibm-plex-sans-latin-400-normal.woff2)}
+@font-face{font-family:Plex;font-weight:bold;src:url(ibm-plex-sans-latin-700-normal.woff2)}
+@font-face{font-family:Mono;src:url(ibm-plex-mono-latin-500-normal.woff2)}
+#switch{display:flex;border:1px solid #8e9189;border-radius:6px;padding:3px;gap:3px}
+#switch button{font:12px Mono;padding:7px 10px;border:none}
+body:not(.sv) #industrial,.sv #classic{background:#102434;color:white}
+.sv{background:#e8e2d4;color:#1a1714;font-family:Plex;--orange:#1a1714}
+.sv header{background:transparent;color:inherit;border-bottom:1px solid}
+.sv strong,.sv h1,.sv h2,.sv h3{font-family:Instrument;font-weight:400;text-transform:none}
+.sv strong{font-size:28px}.sv i,.sv em{display:none}
+.sv small,.sv label,.sv footer,.sv .tag,.sv button,.sv .scale span{font-family:Mono;font-weight:500}
+.sv article,.sv aside,.sv dialog,.sv button,.sv input,.sv #switch{border-radius:0;border-color:#938d80}
+.sv article,.sv aside,.sv dialog{background:#f2ede1;color:inherit;border:1px solid #afa797}
+.sv aside{background:transparent;border-color:#1a1714}
+.sv .stage{background:radial-gradient(#faf7ed,#d6cebb);border-bottom:1px solid #afa797}
+.sv .stage canvas{filter:sepia(.38) saturate(.77)}
+.sv .attempt,.sv .data div{border-color:#c9c1b2}
+.sv .tag,.sv aside small,.sv .data small,.sv footer,.sv p{color:#5c564c}
+.sv input{background:#f6f1e7;font-family:Instrument}
+.sv form button,.sv .primary,.sv #classic{background:#1a1714;color:#e8e2d4}
+.sv .range,.sv #result a{color:#874326}
+.sv .scale{background:#c8c0b2}.sv .scale b{background:#975632}.sv .scale u{background:#171411}
+.sv button:hover{border-color:#974f29;background:#c7ae86;color:#1a1714}
+.sv .top button{background:#e8e2d4}.sv #result button{padding:9px;font-size:12px}
+#result button{margin:3px 0;font-size:13px;padding:10px}
+@media(max-width:600px){#legend{display:block;text-align:right}.sv strong{font-size:23px}.sv h1{font-size:39px}.sv h2{font-size:22px}#switch button{padding:7px 5px;font-size:10px}.sv form button{font-size:13px}.sv .top h2{font-size:20px}.sv .data small{font-size:8px}.sv .top{align-items:start}.sv .tag{max-width:205px}}
