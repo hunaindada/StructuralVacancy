@@ -57,9 +57,11 @@ Last updated: 2026-11-30
 - [ ] Draft X posts for the two new notes still need the owner's rewrite and go-ahead.
 - [ ] Start the daily loop: a morning post with today's deal, and a reply the next day with the price.
 - [ ] Optional: set the `STATS_KEY` secret in Cloudflare to unlock the stats page.
+- [ ] Research note `scale-vs-growth` (/scale-vs-growth) is on a preview branch awaiting the owner's go-ahead. At go-live: add it to `notes.html`, the homepage Notes row and `sitemap.xml` (held back to avoid clashing with the open plain-HTML pages PR), and draft the X post. Its fonts come from `/assets/fonts.css`, copied from that PR; its link card is `og-scale-vs-growth.jpg`; its data download is `/data/scale-vs-growth-50-metros.csv`.
 - [ ] Register the site with Google Search Console and Bing Webmaster Tools and submit the sitemap.
 
 ## Changelog
+- **2026-12-10:** Built the long-form research note `scale-vs-growth` (does metro size or growth drive small-bay demand, 50 metros, five inline SVG charts, methods and sources, public data download). Plain HTML. Preview only, not merged. Every claim is from public C&W, CBRE, Census and BLS data, with the caveats kept next to the numbers.
 - **2026-12-09:** Outbound link click tracking built on branch `outbound-clicks` (not merged): `v.js` sends clicks to external links, `/api/e` stores them in a new `outbound_clicks` table. Preview deploys write to the separate `price-the-deal-preview` database.
 - **2026-12-03:** Find the Broker Math went live at /math with play tracking, a link card and a homepage band. Answers reviewed and six pages revised first.
 - **2026-12-02:** Swapped em dashes in every page title and og:title for plain hyphens.
